@@ -59,7 +59,7 @@ script = ExtResource("1_kqks0")
 transform = Transform3D(-4.371139e-09, 0, 0.1, 0, 0.1, 0, -0.1, 0, -4.371139e-09, 0, -1.1652689, 0)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="player" unique_id=1826003550]
-transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, -0.48700696, 0)
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, -0.48700714, 0)
 shape = SubResource("CapsuleShape3D_g2wno")
 
 [node name="neck" type="Node3D" parent="player" unique_id=194831616]
@@ -188,7 +188,8 @@ transform = Transform3D(67.10999, 0, 0, 0, 84.52519, 0, 0, 0, 43.88112, 0.151279
 shape = SubResource("BoxShape3D_j1gch")
 
 [node name="CSGBox3D" type="CSGBox3D" parent="mlin_izvanka (1)" unique_id=2098347203]
-transform = Transform3D(40.935307, 0, 0, 0, 10, 0, 0, 0, 42.94548, -0.2758789, 137.0929, -0.99803925)
+transform = Transform3D(40.935307, 0, 0, 0, 10, 0, 0, 0, 42.94548, 0, 137.093, 0)
+visible = false
 use_collision = true
 collision_layer = 3
 collision_mask = 3
@@ -213,6 +214,7 @@ shape = SubResource("BoxShape3D_0c1fo")
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1961020417]
 stream = ExtResource("16_438sc")
+volume_db = 1.0
 autoplay = true
 
 [node name="StaticBody3D3" type="StaticBody3D" parent="." unique_id=1666993170]

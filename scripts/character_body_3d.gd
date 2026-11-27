@@ -44,11 +44,13 @@ const JUMP_VELOCITY = 4.5
 @onready var neck: Node3D = $neck
 @onready var camera: Camera3D = $neck/Camera3D
 @onready var animation_player: AnimationPlayer = $lav_tijelo/AnimationPlayer
-@onready var static_body_3d: StaticBody3D = $"../StaticBody3D"
-@onready var collision_shape_3d: CollisionShape3D = $"../StaticBody3D/CollisionShape3D"
+#@onready var static_body_3d: StaticBody3D = $"../StaticBody3D"
+#@onready var collision_shape_3d: CollisionShape3D = $"../StaticBody3D/CollisionShape3D"
 @onready var gel_scene = preload("res://scenes/gel.tscn")
 @onready var ray_cast_3d: RayCast3D = $RayCast3D
+
 @onready var audio_stream_player: AudioStreamPlayer = $"../AudioStreamPlayer"
+var audio_on: bool = 1
 
 
 const MOUSE_SENS: float = 0.005
@@ -159,6 +161,7 @@ func _physics_process(delta: float) -> void:
 			if Input.is_action_just_pressed('interact4'):
 				Global.wheat += wheat
 				get_tree().change_scene_to_file("res://scenes/Mlin.tscn")
+				return
 	
 	if $RayCast3D.is_colliding():
 		var target2 = $RayCast3D.get_collider()
@@ -167,6 +170,7 @@ func _physics_process(delta: float) -> void:
 			
 		if target2.get_node("Label").text == "b":
 			get_tree().change_scene_to_file("res://scenes/death from lava.tscn")
+			return
 	
 	move_and_slide()
 	
@@ -181,7 +185,9 @@ func _physics_process(delta: float) -> void:
 	
 	if time <= 0:
 		get_tree().change_scene_to_file("res://scenes/death from broken heart.tscn")
-	if Input.is_action_just_pressed('mute') and audio_stream_player.playing:
-		audio_stream_player.stop()
-	elif Input.is_action_just_pressed('mute') and not audio_stream_player.playing:
-		audio_stream_player.play()
+	if Input.is_action_just_pressed('mute') and audio_on:
+		audio_stream_player.volume_db=-80.0;
+		audio_on=0
+	elif Input.is_action_just_pressed('mute') and not audio_on:
+		audio_stream_player.volume_db=1.0;
+		audio_on=1

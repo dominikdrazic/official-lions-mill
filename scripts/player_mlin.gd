@@ -43,7 +43,9 @@ const JUMP_VELOCITY = 4.5
 @onready var static_body_3d: StaticBody3D = $"../StaticBody3D"
 @onready var collision_shape_3d: CollisionShape3D = $CollisionShape3D
 @onready var gel_scene = preload("res://scenes/gel.tscn")
+
 @onready var audio_stream_player: AudioStreamPlayer = $"../AudioStreamPlayer"
+var audio_on: bool = 1
 
 const MOUSE_SENS: float = 0.005
 
@@ -129,10 +131,12 @@ func _physics_process(delta: float) -> void:
 	else: 
 		crouch_timer = 0
 		animation_player.stop()
-	if Input.is_action_just_pressed('mute') and audio_stream_player.playing:
-		audio_stream_player.stop()
-	elif Input.is_action_just_pressed('mute') and not audio_stream_player.playing:
-		audio_stream_player.play()
+	if Input.is_action_just_pressed('mute') and audio_on:
+		audio_stream_player.volume_db=-80.0;
+		audio_on=0
+	elif Input.is_action_just_pressed('mute') and not audio_on:
+		audio_stream_player.volume_db=1.0;
+		audio_on=1
 			
 	$CanvasLayer/Label.hide()
 
@@ -157,6 +161,7 @@ func _physics_process(delta: float) -> void:
 			$CanvasLayer/Label.show()
 			if Input.is_action_just_pressed('interact2'):
 				get_tree().change_scene_to_file("res://scenes/Main 3d.tscn")
+				return
 	if $"neck/Camera3D/interact cast".is_colliding():
 		var target = $"neck/Camera3D/interact cast".get_collider()
 		if target != null and target.has_method('interact3'):
@@ -166,12 +171,14 @@ func _physics_process(delta: float) -> void:
 				print(Global.bread)
 				if Global.bread > 0:
 					get_tree().change_scene_to_file("res://scenes/ending.tscn")
+					return
 	if $"neck/Camera3D/interact cast".is_colliding():
 		var target = $"neck/Camera3D/interact cast".get_collider()
 		if target != null and target.has_method('interact7'):
 			$CanvasLayer/Label.show()
 			if Input.is_action_just_pressed('interact2'):
 				get_tree().change_scene_to_file("res://scenes/controls.tscn")
+				return
 	
 	move_and_slide()
 	
