@@ -9,7 +9,6 @@
 [ext_resource type="PackedScene" uid="uid://bavsfnv8eheqg" path="res://3d models/musket (1).glb" id="5_70n1a"]
 [ext_resource type="Script" uid="uid://bcyvoxeooorx6" path="res://scripts/musket.gd" id="6_70n1a"]
 [ext_resource type="Script" uid="uid://bm4v4ejnvd3ey" path="res://scripts/control1.gd" id="8_ov2vb"]
-[ext_resource type="PackedScene" uid="uid://d3jcha1jhg7c2" path="res://scenes/wheat_scene.tscn" id="8_thte1"]
 [ext_resource type="PackedScene" uid="uid://blh5chtwdmf0l" path="res://scenes/teren.tscn" id="11_sdmtn"]
 [ext_resource type="PackedScene" uid="uid://cxn2amrcvpvn" path="res://3d models/mlin_izvanka (1).glb" id="13_srnp5"]
 [ext_resource type="Script" uid="uid://cfehuiybad7vx" path="res://static_body/static_body_3d_2.gd" id="14_bipbk"]
@@ -108,9 +107,6 @@ hit_from_inside = true
 [node name="musket" parent="player/pivot" unique_id=764737414 instance=ExtResource("5_70n1a")]
 transform = Transform3D(-0.1, 0, -8.742278e-09, 0, 0.1, 0, 8.742278e-09, 0, -0.1, 0.16562986, -0.20629668, 0)
 script = ExtResource("6_70n1a")
-
-[node name="StaticBody3D" parent="." unique_id=704948096 instance=ExtResource("8_thte1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.063169, 0, -2.7585804)
 
 [node name="Control" type="Control" parent="." unique_id=1779313991]
 layout_mode = 3
@@ -233,5 +229,11 @@ offset_top = -40.0
 offset_right = 40.0
 offset_bottom = -17.0
 text = "b"
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1692183307]
+transform = Transform3D(294.95746, 0, 0, 0, 377.03674, 0, 0, 0, 294.41367, -0.2758789, 137.0929, -0.99803925)
+visible = false
+use_collision = true
+flip_faces = true
 
 [editable path="teren"]
