@@ -9,7 +9,7 @@ extends CharacterBody3D
 @export var fov_trans_speed = 4.0
 
 @export var crouch_offset = -2.0
-@export var camera_trans_speed = 5.0
+@export var camera_trans_speed = 10.0
 @export var crouch_timer = 0.0
 
 @export var Maxammo = 100
@@ -42,16 +42,16 @@ const JUMP_VELOCITY = 4.5
 @onready var animation_player: AnimationPlayer = $"lav_tijelo (1)"/AnimationPlayer
 @onready var static_body_3d: StaticBody3D = $"../StaticBody3D"
 @onready var collision_shape_3d: CollisionShape3D = $CollisionShape3D
-@onready var gel_scene = preload("res://scenes/gel.tscn")
 
 @onready var audio_stream_player: AudioStreamPlayer = $"../AudioStreamPlayer"
 var audio_on: bool = 1
+
+var crouch_depth = 0
 
 const MOUSE_SENS: float = 0.005
 
 func _ready():
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
-	$neck/lav_glava.hide()
 	default_neck_y = neck.position.y
 
 func _input(event: InputEvent) -> void:
@@ -112,7 +112,7 @@ func _physics_process(delta: float) -> void:
 			velocity.z = move_toward(velocity.z, 0, current_speed)
 
 	var target_height = default_neck_y
-	if (Input.is_action_pressed("crouch") and is_on_floor()) or is_sliding:
+	if Input.is_action_pressed("crouch") or is_sliding:
 		target_height = default_neck_y + crouch_offset
 	neck.position.y = lerp(neck.position.y, target_height, camera_trans_speed * delta)
 
@@ -121,16 +121,26 @@ func _physics_process(delta: float) -> void:
 		target_fov = sprint_fov
 	camera.fov = lerp(camera.fov, target_fov, fov_trans_speed * delta)
 	
-	if (Input.is_action_pressed("right") or Input.is_action_pressed("left") or Input.is_action_pressed("backward") or Input.is_action_pressed("forward")) and current_speed > 1.0:
-		animation_player.play("no_gun_walking")
-	elif Input.is_action_pressed("crouch"):
-		animation_player.play("crouch")
+	if Input.is_action_pressed("crouch"):
+		animation_player.play("no_gun_crouch")
 		crouch_timer += delta
-		if crouch_timer > 0.15:
+		if crouch_depth <0.21:
+			crouch_depth += delta
+		if crouch_timer > 0.21:
 			animation_player.seek(5)
-	else: 
+	elif Input.is_action_pressed("right") or Input.is_action_pressed("left") or Input.is_action_pressed("backward") or Input.is_action_pressed("forward") and current_speed > 2.5:
+		animation_player.play("no_gun_walking",-1,1.5)
+	elif Input.is_action_pressed("right") or Input.is_action_pressed("left") or Input.is_action_pressed("backward") or Input.is_action_pressed("forward"):
+		animation_player.play("no_gun_walking",-1,1)
+	else:
+		if crouch_depth>0:
+			animation_player.play_backwards("no_gun_crouch")
+			crouch_depth -=delta
+		else:
+			animation_player.seek(0)
+			animation_player.stop()
 		crouch_timer = 0
-		animation_player.stop()
+	
 	if Input.is_action_just_pressed('mute') and audio_on:
 		audio_stream_player.volume_db=-80.0;
 		audio_on=0

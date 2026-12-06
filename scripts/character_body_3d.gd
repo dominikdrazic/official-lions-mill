@@ -8,8 +8,8 @@ extends CharacterBody3D
 @export var sprint_fov = 90.0
 @export var fov_trans_speed = 4.0
 
-@export var crouch_offset = -0.2
-@export var camera_trans_speed = 5.0
+@export var crouch_offset = -0.15
+@export var camera_trans_speed = 10.0
 @export var crouch_timer = 0.0
 
 @export var Maxammo = 10
@@ -52,13 +52,17 @@ const JUMP_VELOCITY = 4.5
 @onready var audio_stream_player: AudioStreamPlayer = $"../AudioStreamPlayer"
 var audio_on: bool = 1
 
+#animacije
+var crouch_depth = 0
 
 const MOUSE_SENS: float = 0.005
 
 func _ready():
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
-	$neck/lav_glava.hide()
 	default_neck_y = neck.position.y
+	
+	animation_player.play("gun_walking")
+	animation_player.seek(0)
 
 func _input(event: InputEvent) -> void:
 	
@@ -123,7 +127,8 @@ func _physics_process(delta: float) -> void:
 			velocity.z = move_toward(velocity.z, 0, current_speed)
 
 	var target__height = default_neck_y
-	if (Input.is_action_pressed("crouch") and is_on_floor()) or is_sliding:
+	#if (Input.is_action_pressed("crouch") and is_on_floor()) or is_sliding:
+	if Input.is_action_pressed("crouch") or is_sliding:
 		target__height = default_neck_y + crouch_offset
 	neck.position.y = lerp(neck.position.y, target__height, camera_trans_speed * delta)
 	
@@ -133,17 +138,24 @@ func _physics_process(delta: float) -> void:
 		target_fov = sprint_fov
 	camera.fov = lerp(camera.fov, target_fov, fov_trans_speed * delta)
 	
-	if Input.is_action_pressed("right") or Input.is_action_pressed("left") or Input.is_action_pressed("backward") or Input.is_action_pressed("forward") and current_speed > 2.5:
-		animation_player.play("gun_walking")
-	elif Input.is_action_pressed("crouch"):
+	if Input.is_action_pressed("crouch"):
 		animation_player.play("gun_crouch")
 		crouch_timer += delta
-		if crouch_timer > 0.15:
+		if crouch_depth <0.21:
+			crouch_depth += delta
+		if crouch_timer > 0.21:
 			animation_player.seek(5)
-	else: 
+	elif Input.is_action_pressed("right") or Input.is_action_pressed("left") or Input.is_action_pressed("backward") or Input.is_action_pressed("forward") and current_speed > 2.5:
+		animation_player.play("gun_walking")
+	else:
+		if crouch_depth>0:
+			animation_player.play_backwards("gun_crouch")
+			crouch_depth -=delta
+		else:
+			animation_player.seek(0)
+			animation_player.stop()
 		crouch_timer = 0
-		animation_player.stop()
-
+	print(crouch_depth)
 			
 	$CanvasLayer/Label.hide()
 
@@ -181,7 +193,7 @@ func _physics_process(delta: float) -> void:
 		add_child(gel)
 		var forward_dir = -neck.global_transform.basis.z
 		gel.global_position = neck.global_position + (forward_dir * 1.0)
-		gel.velocity = forward_dir * speed
+		gel.velocity = forward_dir * speed + velocity
 	
 	if time <= 0:
 		get_tree().change_scene_to_file("res://scenes/death from broken heart.tscn")
