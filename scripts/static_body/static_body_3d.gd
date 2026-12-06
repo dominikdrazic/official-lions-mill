@@ -12,3 +12,9 @@ func _ready() -> void:
 	
 func _process(delta: float) -> void:
 	rotation_degrees += spin_speed * delta
+
+
+func _on_area_3d_body_entered(body: Node3D) -> void:
+	if body.is_in_group('player'):
+		queue_free()
+		body.wheat += 10

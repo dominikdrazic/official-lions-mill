@@ -15,8 +15,6 @@ extends CharacterBody3D
 @export var Maxammo = 100
 @export var Ammo = 100
 
-@export var wheat = 0 
-@export var base_wheat = 0
 
 @export var slide_duration = 3.0
 @export var slide_friction = 10.0
@@ -24,6 +22,9 @@ extends CharacterBody3D
 
 @export var bounce = 0.0
 @export var bounce_timer = 2.0
+
+@export var wheat = 0
+
 
 var speed := 15.0
 

@@ -50,7 +50,7 @@ environment = SubResource("Environment_g2wno")
 transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 7.3217278, 0)
 shadow_enabled = true
 
-[node name="player" type="CharacterBody3D" parent="." unique_id=553121735]
+[node name="player" type="CharacterBody3D" parent="." unique_id=553121735 groups=["player"]]
 unique_name_in_owner = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1884344, 14.610399, -0.50732434)
 script = ExtResource("1_kqks0")
@@ -77,7 +77,7 @@ hit_from_inside = true
 [node name="lav_glava" parent="player/neck" unique_id=1729191639 instance=ExtResource("4_5wbvw")]
 transform = Transform3D(-4.371139e-09, 0, 0.1, 0, 0.1, 0, -0.1, 0, -4.371139e-09, 0, -1.1528343, 0)
 
-[node name="Icosphere" parent="player/neck/lav_glava" index="0" unique_id=2131626172]
+[node name="Icosphere" parent="player/neck/lav_glava" index="0" unique_id=1078447194]
 cast_shadow = 3
 
 [node name="CanvasLayer" type="CanvasLayer" parent="player" unique_id=161459391]

@@ -17,3 +17,11 @@ transform = Transform3D(0.14, 0, 0, 0, 0.059387922, -0.12677963, 0, 0.12677963, 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=836433267]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0047693253, -0.017303824, 0.01071763)
 shape = SubResource("SphereShape3D_wruv7")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1249911942]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=921685914]
+transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, 0.0047693253, -0.017303824, 0.01071763)
+shape = SubResource("SphereShape3D_wruv7")
+
+[connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]
