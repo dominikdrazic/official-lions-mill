@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="Hack club haven"
+config/name="lavov mlin"
 run/main_scene="uid://bh3d2cu2aijop"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://other/icon.svg"
