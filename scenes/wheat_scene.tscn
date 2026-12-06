@@ -1,12 +1,14 @@
 [gd_scene format=3 uid="uid://d3jcha1jhg7c2"]
 
-[ext_resource type="Script" uid="uid://bvrb7x2a32dee" path="res://static_body/static_body_3d.gd" id="1_r33bm"]
-[ext_resource type="PackedScene" uid="uid://16r6gp6uu3gg" path="res://3d models/wheat.glb" id="2_5ppqp"]
+[ext_resource type="Script" uid="uid://bvrb7x2a32dee" path="res://scripts/static_body/static_body_3d.gd" id="1_r33bm"]
+[ext_resource type="PackedScene" uid="uid://16r6gp6uu3gg" path="res://3d models/wheat/wheat.glb" id="2_5ppqp"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_wruv7"]
 radius = 0.4094324
 
 [node name="StaticBody3D" type="StaticBody3D" unique_id=704948096]
+collision_layer = 8
+collision_mask = 8
 script = ExtResource("1_r33bm")
 
 [node name="wheat" parent="." unique_id=2070327919 instance=ExtResource("2_5ppqp")]
