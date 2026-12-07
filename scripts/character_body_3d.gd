@@ -155,7 +155,6 @@ func _physics_process(delta: float) -> void:
 			animation_player.seek(0)
 			animation_player.stop()
 		crouch_timer = 0
-	print(crouch_depth)
 			
 	$CanvasLayer/Label.hide()
 

@@ -41,7 +41,7 @@ const JUMP_VELOCITY = 4.5
 @onready var neck: Node3D = $neck
 @onready var camera: Camera3D = $neck/Camera3D
 @onready var animation_player: AnimationPlayer = $"lav_tijelo (1)"/AnimationPlayer
-@onready var static_body_3d: StaticBody3D = $"../StaticBody3D"
+#@onready var static_body_3d: StaticBody3D = $"../StaticBody3D"
 @onready var collision_shape_3d: CollisionShape3D = $CollisionShape3D
 
 @onready var audio_stream_player: AudioStreamPlayer = $"../AudioStreamPlayer"

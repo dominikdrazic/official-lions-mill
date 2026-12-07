@@ -2,14 +2,14 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bgfx0e74vof0s"
+uid="uid://b74wv44wnmgob"
 path.s3tc="res://.godot/imported/teren_lava_texture.png-3bdb37d599b7db6c6faacf7f05154249.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "3eea83bb217d6039729e5dc3858a1eeb"
+"md5": "a4f62485d8e439b6453477bab0219101"
 }
 
 [deps]

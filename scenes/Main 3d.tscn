@@ -10,9 +10,8 @@
 [ext_resource type="Script" uid="uid://bm4v4ejnvd3ey" path="res://scripts/control1.gd" id="8_ov2vb"]
 [ext_resource type="PackedScene" uid="uid://cox747i2wg2ry" path="res://scenes/mlin_izvanka.tscn" id="10_tyqmy"]
 [ext_resource type="PackedScene" uid="uid://blh5chtwdmf0l" path="res://scenes/teren.tscn" id="11_sdmtn"]
+[ext_resource type="Script" uid="uid://bk3f03v1w65oh" path="res://scenes/teren.gd" id="11_tyqmy"]
 [ext_resource type="Script" uid="uid://cfehuiybad7vx" path="res://scripts/static_body/static_body_3d_2.gd" id="14_bipbk"]
-[ext_resource type="PackedScene" uid="uid://bi6fegwrdl1g6" path="res://3d models/vjetrenjača/vjetrenjača.glb" id="14_tyqmy"]
-[ext_resource type="Script" uid="uid://dcusn2bn4pq47" path="res://3d models/vjetrenjača/vjetrenjača.gd" id="15_81vyt"]
 [ext_resource type="AudioStream" uid="uid://lyn2ffin2850" path="res://music/theme_outside.wav" id="16_438sc"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_0akgw"]
@@ -37,8 +36,6 @@ data = PackedVector3Array(-5, 0.1576, 5, 5, 0.1576, -5, 5, 0.1576, 5, -5, 0.1576
 
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_81vyt"]
 data = PackedVector3Array(0, -1, -7, 0, 19, 7, 0, -1, 7, 0, -1, -7, 0, 19, -7, 0, 19, 7, 0, -1, 7, -1, 19, 7, -1, -1, 7, 0, -1, 7, 0, 19, 7, -1, 19, 7, -1, -1, 7, -1, 19, 7, -1, 19, 9, -1, -1, 7, -1, 19, 9, -1, -1, 9, -1, -1, 9, -1, 19, 9, 1, 19, 9, -1, -1, 9, 1, 19, 9, 1, -1, 9, 1, -1, -9, -1, 19, -9, -1, -1, -9, 1, -1, -9, 1, 19, -9, -1, 19, -9, -1, -1, -9, -1, 19, -9, -1, 19, -7, -1, -1, -9, -1, 19, -7, -1, -1, -7, -1, -1, -7, -1, 19, -7, 0, 19, -7, -1, -1, -7, 0, 19, -7, 0, -1, -7, -1, 19, 7, -1, 21, 9, -1, 19, 9, -1, 19, 9, 1, 19, 10.8, 1, 19, 9, -1, 19, 9, -1, 19, 10.8, 1, 19, 10.8, -1, 21, 9, -1, 19, 10.8, -1, 19, 9, -1, 21, 9, -1, 21, 10.8, -1, 19, 10.8, 1, 21, 9, -1, 21, 10.8, -1, 21, 9, 1, 21, 9, 1, 21, 10.8, -1, 21, 10.8, 1, 21, 7, 1, 21, 9, -1, 21, 9, 1, 21, 7, -1, 21, 9, -1, 21, 7, -1, 19, 7, -1, 21, 7, -1, 21, 9, 1, 21, -7, 1, 21, 7, -1, 21, 7, 1, 21, -7, -1, 21, 7, -1, 21, -7, -1, 21, -7, -1, 21, 7, -1, 19, 7, -1, 21, -7, 1, 21, -9, 1, 21, -7, -1, 21, -7, -1, 19, 7, -1, 19, -7, -1, 19, -7, -1, 19, 7, 0, 19, 7, -1, 19, -7, 0, 19, 7, 0, 19, -7, -1, 19, -9, -1, 21, -7, -1, 19, -7, -1, 21, -7, -1, 21, -9, 1, 21, -9, -1, 19, -9, -1, 21, -9, -1, 21, -7, -1, 21, -9, 1, 21, -10.8, 1, 21, -9, -1, 21, -9, -1, 21, -10.8, 1, 21, -10.8, -1, 19, -9, -1, 21, -10.8, -1, 21, -9, -1, 19, -9, -1, 19, -10.8, -1, 21, -10.8, 1, 19, -9, -1, 19, -10.8, -1, 19, -9, 1, 19, -9, 1, 19, -10.8, -1, 19, -10.8, 0, -1, -7, 1, 19, -7, 1, -1, -7, 0, -1, -7, 0, 19, -7, 1, 19, -7, 1, -1, -7, 1, 19, -9, 1, -1, -9, 1, -1, -7, 1, 19, -7, 1, 19, -9, 0, 19, -7, 0, 19, 7, 1, 19, 7, 0, 19, -7, 1, 19, 7, 1, 19, -7, 1, 19, -7, 1, 19, 7, 1, 21, 7, 1, 19, -7, 1, 21, 7, 1, 21, -7, 1, 19, -7, 1, 21, -7, 1, 21, -9, 1, 19, -7, 1, 21, -9, 1, 19, -9, 1, 21, -9, 1, 19, -10.8, 1, 19, -9, 1, 21, -9, 1, 21, -10.8, 1, 19, -10.8, 1, -1, 9, 1, 19, 7, 1, -1, 7, 1, -1, 7, 1, 19, 7, 0, 19, 7, 1, -1, 7, 0, 19, 7, 0, -1, 7, 1, -1, 9, 1, 19, 9, 1, 19, 7, 1, 19, 9, 1, 21, 7, 1, 19, 7, 1, 19, 9, 1, 21, 9, 1, 21, 7, 1, 19, 9, 1, 21, 10.8, 1, 21, 9, 1, 19, 9, 1, 19, 10.8, 1, 21, 10.8, 1, 19, -10.8, -1, 21, -10.8, -1, 19, -10.8, 1, 19, -10.8, 1, 21, -10.8, -1, 21, -10.8, -1, 19, 10.8, 1, 21, 10.8, 1, 19, 10.8, -1, 19, 10.8, -1, 21, 10.8, 1, 21, 10.8)
-
-[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_j1gch"]
 
 [node name="Node3D" type="Node3D" unique_id=1744518480]
 script = ExtResource("1_iupmp")
@@ -77,7 +74,7 @@ hit_from_inside = true
 [node name="lav_glava" parent="player/neck" unique_id=1729191639 instance=ExtResource("4_5wbvw")]
 transform = Transform3D(-4.371139e-09, 0, 0.1, 0, 0.1, 0, -0.1, 0, -4.371139e-09, 0, -1.1528343, 0)
 
-[node name="Icosphere" parent="player/neck/lav_glava" index="0" unique_id=1078447194]
+[node name="Icosphere" parent="player/neck/lav_glava" index="0" unique_id=2131626172]
 cast_shadow = 3
 
 [node name="CanvasLayer" type="CanvasLayer" parent="player" unique_id=161459391]
@@ -182,11 +179,18 @@ collision_layer = 3
 collision_mask = 3
 
 [node name="teren" parent="." unique_id=326374281 instance=ExtResource("11_sdmtn")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.079802275, -2.2692327, -0.64201736)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.08, -3.41, -0.642)
+script = ExtResource("11_tyqmy")
 
-[node name="StaticBody3D2" parent="teren" index="3" unique_id=187711377]
-collision_layer = 3
-collision_mask = 3
+[node name="Plane" parent="teren" index="0" unique_id=330636169]
+blend_shapes/frame_0029 = 0.008251846
+blend_shapes/frame_0030 = 0.99174815
+
+[node name="Label" type="Label" parent="teren/StaticBody3D2" parent_id_path=PackedInt32Array(326374281, 714874166) index="0" unique_id=1664342330]
+offset_top = -40.0
+offset_right = 40.0
+offset_bottom = -17.0
+text = "b"
 
 [node name="mill_eneterences" type="StaticBody3D" parent="." unique_id=1230791833]
 collision_layer = 4
@@ -206,30 +210,11 @@ stream = ExtResource("16_438sc")
 volume_db = 1.0
 autoplay = true
 
-[node name="death" type="StaticBody3D" parent="." unique_id=1666993170]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.079802394, -2.2692327, -0.64201736)
-collision_layer = 16
-collision_mask = 16
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="death" unique_id=771541123]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.17035961, 0)
-shape = SubResource("WorldBoundaryShape3D_j1gch")
-
-[node name="Label" type="Label" parent="death" unique_id=1877070400]
-offset_top = -40.0
-offset_right = 40.0
-offset_bottom = -17.0
-text = "b"
-
 [node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1692183307]
 transform = Transform3D(294.95746, 0, 0, 0, 377.03674, 0, 0, 0, 294.41367, -0.2758789, 137.0929, -0.99803925)
 visible = false
 use_collision = true
 flip_faces = true
-
-[node name="vjetrenjača" parent="." unique_id=422861903 instance=ExtResource("14_tyqmy")]
-transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, -2.996, 12.146, -0.542)
-script = ExtResource("15_81vyt")
 
 [editable path="player/neck/lav_glava"]
 [editable path="MLIN"]

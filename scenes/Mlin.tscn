@@ -201,7 +201,7 @@ hit_from_inside = true
 [node name="lav_glava" parent="player mlin/neck" unique_id=1729191639 instance=ExtResource("5_pbiqq")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, -11.351927, 0)
 
-[node name="Icosphere" parent="player mlin/neck/lav_glava" index="0" unique_id=1078447194]
+[node name="Icosphere" parent="player mlin/neck/lav_glava" index="0" unique_id=2131626172]
 cast_shadow = 3
 
 [node name="Control" type="Control" parent="player mlin" unique_id=758825908]
