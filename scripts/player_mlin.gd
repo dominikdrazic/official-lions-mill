@@ -47,6 +47,11 @@ const JUMP_VELOCITY = 4.5
 @onready var audio_stream_player: AudioStreamPlayer = $"../AudioStreamPlayer"
 var audio_on: bool = 1
 
+var start_position_3 = Vector3(0.0, 0.683, 1.515)
+var start_position_4 = Vector3(1.514, 0.622, 0.0)
+var start_rotation_3 = 0
+var start_rotation_4 = 3.14/2+0.1
+
 var crouch_depth = 0
 
 const MOUSE_SENS: float = 0.005
@@ -54,6 +59,13 @@ const MOUSE_SENS: float = 0.005
 func _ready():
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	default_neck_y = neck.position.y
+	
+	if (Global.spawn_location==3):
+		position=start_position_3
+		rotation=Vector3(0,start_rotation_3,0)
+	elif (Global.spawn_location==4):
+		position=start_position_4
+		rotation=Vector3(0,start_rotation_4,0)
 
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("ui_cancel"):
@@ -164,13 +176,15 @@ func _physics_process(delta: float) -> void:
 			$CanvasLayer/Label.show()
 			if Input.is_action_just_pressed('interact1'):
 				Global.flour += Global.wheat/2
-				Global.wheat = Global.wheat - (Global.wheat/2)*2
+				#Global.wheat = Global.wheat - (Global.wheat/2)*2
+				Global.wheat = 0
 				print(Global.flour)
 	if $"neck/Camera3D/interact cast".is_colliding():
 		var target = $"neck/Camera3D/interact cast".get_collider()
 		if target != null and target.has_method('interact2'):
 			$CanvasLayer/Label.show()
 			if Input.is_action_just_pressed('interact2'):
+				Global.spawn_location = 1
 				get_tree().change_scene_to_file("res://scenes/Main 3d.tscn")
 				return
 	if $"neck/Camera3D/interact cast".is_colliding():
@@ -189,6 +203,14 @@ func _physics_process(delta: float) -> void:
 			$CanvasLayer/Label.show()
 			if Input.is_action_just_pressed('interact2'):
 				get_tree().change_scene_to_file("res://scenes/controls.tscn")
+				return
+	if $"neck/Camera3D/interact cast".is_colliding():
+		var target = $"neck/Camera3D/interact cast".get_collider()
+		if target != null and target.has_method('interact8'):
+			$CanvasLayer/Label.show()
+			if Input.is_action_just_pressed('interact2'):
+				Global.spawn_location = 2
+				get_tree().change_scene_to_file("res://scenes/Main 3d.tscn")
 				return
 	
 	move_and_slide()

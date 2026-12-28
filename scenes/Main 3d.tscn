@@ -11,6 +11,7 @@
 [ext_resource type="PackedScene" uid="uid://cox747i2wg2ry" path="res://scenes/mlin_izvanka.tscn" id="10_tyqmy"]
 [ext_resource type="PackedScene" uid="uid://blh5chtwdmf0l" path="res://scenes/teren.tscn" id="11_sdmtn"]
 [ext_resource type="Script" uid="uid://bk3f03v1w65oh" path="res://scenes/teren.gd" id="11_tyqmy"]
+[ext_resource type="Script" uid="uid://cyvncx4kxvpqh" path="res://scenes/mill_eneterence_vrata.gd" id="13_sdmtn"]
 [ext_resource type="Script" uid="uid://cfehuiybad7vx" path="res://scripts/static_body/static_body_3d_2.gd" id="14_bipbk"]
 [ext_resource type="AudioStream" uid="uid://lyn2ffin2850" path="res://music/theme_outside.wav" id="16_438sc"]
 
@@ -25,6 +26,8 @@ sky_material = SubResource("ProceduralSkyMaterial_0akgw")
 background_mode = 2
 sky = SubResource("Sky_wruv7")
 glow_enabled = true
+fog_enabled = true
+fog_light_color = Color(0.7280608, 0.48254055, 0.3610686, 1)
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_g2wno"]
 
@@ -49,7 +52,7 @@ shadow_enabled = true
 
 [node name="player" type="CharacterBody3D" parent="." unique_id=553121735 groups=["player"]]
 unique_name_in_owner = true
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1884344, 14.610399, -0.50732434)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.7556199, 0.2958088, -0.4922784)
 script = ExtResource("1_kqks0")
 
 [node name="lav_tijelo" parent="player" unique_id=77285147 instance=ExtResource("2_5wbvw")]
@@ -192,16 +195,21 @@ offset_right = 40.0
 offset_bottom = -17.0
 text = "b"
 
-[node name="mill_eneterences" type="StaticBody3D" parent="." unique_id=1230791833]
+[node name="mill_eneterence_krov" type="StaticBody3D" parent="." unique_id=1230791833]
 collision_layer = 4
 collision_mask = 4
 script = ExtResource("14_bipbk")
 
-[node name="CollisionShape3D3" type="CollisionShape3D" parent="mill_eneterences" unique_id=922529241]
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="mill_eneterence_krov" unique_id=922529241]
 transform = Transform3D(-0.1, -8.742278e-09, 0, 8.742278e-09, -0.1, 0, 0, 0, 0.1, -2.996, 13.342673, -0.542)
 shape = SubResource("ConcavePolygonShape3D_tyqmy")
 
-[node name="CollisionShape3D4" type="CollisionShape3D" parent="mill_eneterences" unique_id=204414933]
+[node name="mill_eneterence_vrata" type="StaticBody3D" parent="." unique_id=1286218629]
+collision_layer = 4
+collision_mask = 4
+script = ExtResource("13_sdmtn")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="mill_eneterence_vrata" unique_id=578367259]
 transform = Transform3D(-0.1, 0, -8.742278e-09, 0, 0.1, 0, 8.742278e-09, 0, -0.1, 0.3039999, -0.894, -0.542)
 shape = SubResource("ConcavePolygonShape3D_81vyt")
 

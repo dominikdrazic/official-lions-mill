@@ -52,6 +52,8 @@ const JUMP_VELOCITY = 4.5
 @onready var audio_stream_player: AudioStreamPlayer = $"../AudioStreamPlayer"
 var audio_on: bool = 1
 
+var start_position_1 = Vector3(-2.534, 14.764, -0.492)
+var start_position_2 = Vector3(0.756, 0.756, -0.492)
 #animacije
 var crouch_depth = 0
 
@@ -63,6 +65,11 @@ func _ready():
 	
 	animation_player.play("gun_walking")
 	animation_player.seek(0)
+	
+	if (Global.spawn_location==1):
+		position=start_position_1
+	elif (Global.spawn_location==2):
+		position=start_position_2
 
 func _input(event: InputEvent) -> void:
 	
@@ -171,6 +178,16 @@ func _physics_process(delta: float) -> void:
 			$CanvasLayer/Label.show()
 			if Input.is_action_just_pressed('interact4'):
 				Global.wheat += wheat
+				Global.spawn_location=3
+				get_tree().change_scene_to_file("res://scenes/Mlin.tscn")
+				return
+	if $"neck/Camera3D/interact cast".is_colliding():
+		var target = $"neck/Camera3D/interact cast".get_collider()
+		if target != null and target.has_method('interact9'):
+			$CanvasLayer/Label.show()
+			if Input.is_action_just_pressed('interact4'):
+				Global.wheat += wheat
+				Global.spawn_location=4
 				get_tree().change_scene_to_file("res://scenes/Mlin.tscn")
 				return
 	
