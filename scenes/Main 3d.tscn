@@ -4,30 +4,33 @@
 [ext_resource type="Script" uid="uid://c06rq55jq147g" path="res://scripts/character_body_3d.gd" id="1_kqks0"]
 [ext_resource type="Texture2D" uid="uid://crlcxcn223iyy" path="res://images/3706814-200.png" id="2_0akgw"]
 [ext_resource type="PackedScene" uid="uid://dtqcij6t6avlo" path="res://3d models/lav/lav_tijelo/lav_tijelo (2).glb" id="2_5wbvw"]
+[ext_resource type="Texture2D" uid="uid://dl7g5s0bnypnq" path="res://images/sky.png" id="2_tyqmy"]
 [ext_resource type="PackedScene" uid="uid://bmcqbxpu5serl" path="res://3d models/lav/lav_glava/lav_glava.glb" id="4_5wbvw"]
-[ext_resource type="PackedScene" uid="uid://bavsfnv8eheqg" path="res://3d models/musket/musket (1).glb" id="5_70n1a"]
-[ext_resource type="Script" uid="uid://bcyvoxeooorx6" path="res://scripts/musket.gd" id="6_70n1a"]
+[ext_resource type="Script" uid="uid://dh4n5o5g2y47t" path="res://scripts/musket.gd" id="7_81vyt"]
+[ext_resource type="PackedScene" uid="uid://dw6ud2vdmohtd" path="res://3d models/musket/musket.glb" id="7_tyqmy"]
 [ext_resource type="Script" uid="uid://bm4v4ejnvd3ey" path="res://scripts/control1.gd" id="8_ov2vb"]
 [ext_resource type="PackedScene" uid="uid://cox747i2wg2ry" path="res://scenes/mlin_izvanka.tscn" id="10_tyqmy"]
-[ext_resource type="PackedScene" uid="uid://blh5chtwdmf0l" path="res://scenes/teren.tscn" id="11_sdmtn"]
-[ext_resource type="Script" uid="uid://bk3f03v1w65oh" path="res://scenes/teren.gd" id="11_tyqmy"]
+[ext_resource type="PackedScene" uid="uid://bx86famuhh8kn" path="res://scenes/teren.tscn" id="10_w82te"]
+[ext_resource type="Script" uid="uid://dsccydns6hsvd" path="res://scripts/teren.gd" id="11_sdmtn"]
 [ext_resource type="Script" uid="uid://cyvncx4kxvpqh" path="res://scenes/mill_eneterence_vrata.gd" id="13_sdmtn"]
 [ext_resource type="Script" uid="uid://cfehuiybad7vx" path="res://scripts/static_body/static_body_3d_2.gd" id="14_bipbk"]
 [ext_resource type="AudioStream" uid="uid://lyn2ffin2850" path="res://music/theme_outside.wav" id="16_438sc"]
 
-[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_0akgw"]
-sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
-ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_aiyxu"]
+panorama = ExtResource("2_tyqmy")
 
-[sub_resource type="Sky" id="Sky_wruv7"]
-sky_material = SubResource("ProceduralSkyMaterial_0akgw")
+[sub_resource type="Sky" id="Sky_oilgr"]
+sky_material = SubResource("PanoramaSkyMaterial_aiyxu")
 
 [sub_resource type="Environment" id="Environment_g2wno"]
 background_mode = 2
-sky = SubResource("Sky_wruv7")
+sky = SubResource("Sky_oilgr")
 glow_enabled = true
 fog_enabled = true
-fog_light_color = Color(0.7280608, 0.48254055, 0.3610686, 1)
+fog_light_color = Color(0.6845535, 0.4201491, 0.32119364, 1)
+fog_density = 0.002
+fog_aerial_perspective = 0.121
+fog_sky_affect = 0.805
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_g2wno"]
 
@@ -53,6 +56,7 @@ shadow_enabled = true
 [node name="player" type="CharacterBody3D" parent="." unique_id=553121735 groups=["player"]]
 unique_name_in_owner = true
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.7556199, 0.2958088, -0.4922784)
+floor_max_angle = 1.3089969
 script = ExtResource("1_kqks0")
 
 [node name="lav_tijelo" parent="player" unique_id=77285147 instance=ExtResource("2_5wbvw")]
@@ -105,9 +109,9 @@ hit_from_inside = true
 
 [node name="pivot" type="Node3D" parent="player" unique_id=111929905]
 
-[node name="musket" parent="player/pivot" unique_id=764737414 instance=ExtResource("5_70n1a")]
-transform = Transform3D(-0.1, 0, -8.742278e-09, 0, 0.1, 0, 8.742278e-09, 0, -0.1, 0.16562986, -0.20629668, 0)
-script = ExtResource("6_70n1a")
+[node name="musket" parent="player/pivot" unique_id=777584283 instance=ExtResource("7_tyqmy")]
+transform = Transform3D(-0.1, 0, 8.742278e-09, 0, 0.1, 0, -8.742278e-09, 0, -0.1, 0.166, -0.206, 0)
+script = ExtResource("7_81vyt")
 
 [node name="Control" type="Control" parent="." unique_id=1779313991]
 layout_mode = 3
@@ -181,19 +185,9 @@ theme_override_styles/panel = SubResource("StyleBoxTexture_d8rko")
 collision_layer = 3
 collision_mask = 3
 
-[node name="teren" parent="." unique_id=326374281 instance=ExtResource("11_sdmtn")]
+[node name="teren" parent="." unique_id=376178614 instance=ExtResource("10_w82te")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.08, -3.41, -0.642)
-script = ExtResource("11_tyqmy")
-
-[node name="Plane" parent="teren" index="0" unique_id=330636169]
-blend_shapes/frame_0029 = 0.008251846
-blend_shapes/frame_0030 = 0.99174815
-
-[node name="Label" type="Label" parent="teren/StaticBody3D2" parent_id_path=PackedInt32Array(326374281, 714874166) index="0" unique_id=1664342330]
-offset_top = -40.0
-offset_right = 40.0
-offset_bottom = -17.0
-text = "b"
+script = ExtResource("11_sdmtn")
 
 [node name="mill_eneterence_krov" type="StaticBody3D" parent="." unique_id=1230791833]
 collision_layer = 4
@@ -219,12 +213,13 @@ volume_db = 1.0
 autoplay = true
 
 [node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1692183307]
-transform = Transform3D(294.95746, 0, 0, 0, 377.03674, 0, 0, 0, 294.41367, -0.2758789, 137.0929, -0.99803925)
+transform = Transform3D(302.10785, 0, 0, 0, 377.03674, 0, 0, 0, 296.97617, 0.89224243, 137.0929, 4.2585335)
 visible = false
 use_collision = true
 flip_faces = true
 
 [editable path="player/neck/lav_glava"]
+[editable path="player/pivot/musket"]
 [editable path="MLIN"]
 [editable path="MLIN/vjetrenjača"]
 [editable path="MLIN/mlin_izvanka"]

@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cwuygbq815243"
-path.s3tc="res://.godot/imported/musket (1)_metal1.png-96ec2f5f407107efcb8a1af9a1d65275.s3tc.ctex"
+uid="uid://ckqgoyobemeik"
+path.s3tc="res://.godot/imported/tree1_drvo.png-0ae3b14867698ee42cfefc0872928183.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "b4ede7b1a07fa83b32b0b3bf09bdd973"
+"md5": "af4ff1064485638451d2d7406528ccfe"
 }
 
 [deps]
 
-source_file="res://3d models/musket/musket (1)_metal1.png"
-dest_files=["res://.godot/imported/musket (1)_metal1.png-96ec2f5f407107efcb8a1af9a1d65275.s3tc.ctex"]
+source_file="res://3d models/trees/tree1/tree1_drvo.png"
+dest_files=["res://.godot/imported/tree1_drvo.png-0ae3b14867698ee42cfefc0872928183.s3tc.ctex"]
 
 [params]
 

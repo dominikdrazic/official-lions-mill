@@ -2,20 +2,17 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://darwnsheyb6yg"
-path.s3tc="res://.godot/imported/musket (1)_drvo.png-289e8c595dc082c84961c7127a3514df.s3tc.ctex"
+uid="uid://dl7g5s0bnypnq"
+path.s3tc="res://.godot/imported/sky.png-08ac01b276b8d7ae698a9aae0f1a275b.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
-generator_parameters={
-"md5": "f7e233f7909db3f797597df4a3efa121"
-}
 
 [deps]
 
-source_file="res://3d models/musket/musket (1)_drvo.png"
-dest_files=["res://.godot/imported/musket (1)_drvo.png-289e8c595dc082c84961c7127a3514df.s3tc.ctex"]
+source_file="res://images/sky.png"
+dest_files=["res://.godot/imported/sky.png-08ac01b276b8d7ae698a9aae0f1a275b.s3tc.ctex"]
 
 [params]
 

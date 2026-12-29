@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://bavsfnv8eheqg"
-path="res://.godot/imported/musket (1).glb-03999795ee2935bdfbb0a029e15ebd39.scn"
+uid="uid://o5kfftijk52u"
+path="res://.godot/imported/tree1.glb-c953b1f53cd1b558eef69dd1b2de3875.scn"
 
 [deps]
 
-source_file="res://3d models/musket/musket (1).glb"
-dest_files=["res://.godot/imported/musket (1).glb-03999795ee2935bdfbb0a029e15ebd39.scn"]
+source_file="res://3d models/trees/tree1/tree1.glb"
+dest_files=["res://.godot/imported/tree1.glb-c953b1f53cd1b558eef69dd1b2de3875.scn"]
 
 [params]
 
@@ -39,7 +39,19 @@ import_script/path=""
 materials/extract=0
 materials/extract_format=0
 materials/extract_path=""
-_subresources={}
+_subresources={
+"meshes": {
+"tree1_Mesh": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://3d models/trees/tree1/tree1.res",
+"save_to_file/path": "uid://d15u26npi7tpf"
+}
+}
+}
 gltf/naming_version=2
 gltf/embedded_image_handling=1
 gltf/texture_map_mode=1
