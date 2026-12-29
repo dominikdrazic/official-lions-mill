@@ -59,6 +59,8 @@ var crouch_depth = 0
 
 const MOUSE_SENS: float = 0.005
 
+var menu = preload("res://menu.tscn")
+
 func _ready():
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	default_neck_y = neck.position.y
@@ -72,6 +74,9 @@ func _ready():
 		position=start_position_2
 
 func _input(event: InputEvent) -> void:
+	if Input.is_action_just_pressed('ui_cancel'):
+		var menu_instance = menu.instantiate()
+		get_tree().root.add_child(menu_instance)
 	
 		
 	if event.is_action_pressed("ui_cancel"):

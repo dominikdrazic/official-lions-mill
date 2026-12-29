@@ -54,6 +54,9 @@ var start_rotation_4 = 3.14/2+0.1
 
 var crouch_depth = 0
 
+var menu = preload("res://menu.tscn")
+
+
 const MOUSE_SENS: float = 0.005
 
 func _ready():
@@ -80,6 +83,10 @@ func _input(event: InputEvent) -> void:
 		neck.rotation.x = deg_to_rad(clamp(rad_to_deg(neck.rotation.x), -90, 60))
 
 func _physics_process(delta: float) -> void:
+	
+	if Input.is_action_just_pressed('ui_cancel'):
+		var menu_instance = menu.instantiate()
+		get_tree().root.add_child(menu_instance)
 	
 	
 	if not is_on_floor():

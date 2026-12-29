@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://c30mgagijqb15"]
+
+[ext_resource type="Script" uid="uid://birsccdnts8by" path="res://scripts/control.gd" id="1_r67kn"]
+[ext_resource type="Texture2D" uid="uid://crlcxcn223iyy" path="res://images/3706814-200.png" id="2_brbbq"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_yic7c"]
+texture = ExtResource("2_brbbq")
+
+[node name="Control" type="Control" unique_id=138927941]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_r67kn")
+
+[node name="Panel" type="Panel" parent="." unique_id=222093170]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -37.0
+offset_top = -36.75
+offset_right = 37.0
+offset_bottom = 36.75
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_yic7c")
+
+[node name="Label3" type="Label" parent="." unique_id=898079751]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -65.0
+offset_right = 196.0
+grow_vertical = 0
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 32
+text = "wheat"
+vertical_alignment = 1
+
+[node name="Label" type="Label" parent="." unique_id=1829511593]
+layout_mode = 0
+offset_top = 512.0
+offset_right = 180.0
+offset_bottom = 580.0
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 32
+text = "Brašno"
+vertical_alignment = 1

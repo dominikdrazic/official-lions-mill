@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://cyh6vufg1k6lj"]
+
+[ext_resource type="Texture2D" uid="uid://q5d1ey16l6vg" path="res://music/gear-wheel-icon-metal-gear-free-png.webp" id="1_4yna2"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_j1gch"]
+texture = ExtResource("1_4yna2")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_li42m"]
+texture = ExtResource("1_4yna2")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_njst4"]
+texture = ExtResource("1_4yna2")
+
+[node name="Control2" type="Control" unique_id=1729908614]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+
+[node name="Button" type="Button" parent="." unique_id=1649081058]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -62.0
+offset_bottom = 52.0
+grow_horizontal = 0
+theme_override_styles/normal = SubResource("StyleBoxTexture_j1gch")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_li42m")
+theme_override_styles/hover = SubResource("StyleBoxTexture_njst4")
