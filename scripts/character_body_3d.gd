@@ -165,13 +165,7 @@ func _physics_process(delta: float) -> void:
 			
 	$CanvasLayer/Label.hide()
 
-	if $"neck/Camera3D/interact cast".is_colliding():
-		var target = $"neck/Camera3D/interact cast".get_collider()
-		if target != null and target.has_method('interact'):
-			$CanvasLayer/Label.show()
-			if Input.is_action_just_pressed('interact'):
-				wheat += 10
-				target.queue_free()
+	
 	if $"neck/Camera3D/interact cast".is_colliding():
 		var target = $"neck/Camera3D/interact cast".get_collider()
 		if target != null and target.has_method('interact4'):

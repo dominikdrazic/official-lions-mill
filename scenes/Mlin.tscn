@@ -161,16 +161,16 @@ shadow_blur = 0.0
 [node name="mlin" parent="." unique_id=581571603 instance=ExtResource("1_dq6xe")]
 transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 0, 0.491, 0)
 
-[node name="svića" parent="mlin" index="2" unique_id=1645339225]
+[node name="svića" parent="mlin" index="2" unique_id=1834949800]
 cast_shadow = 0
 
-[node name="svića_001" parent="mlin" index="3" unique_id=861421286]
+[node name="svića_001" parent="mlin" index="3" unique_id=1410470601]
 cast_shadow = 0
 
-[node name="svića_002" parent="mlin" index="4" unique_id=265504199]
+[node name="svića_002" parent="mlin" index="4" unique_id=2000640875]
 cast_shadow = 0
 
-[node name="svića_003" parent="mlin" index="5" unique_id=990673949]
+[node name="svića_003" parent="mlin" index="5" unique_id=1762149023]
 cast_shadow = 0
 
 [node name="StaticBody3D4" type="StaticBody3D" parent="mlin" unique_id=2055861582]
@@ -284,7 +284,7 @@ hit_from_inside = true
 [node name="lav_glava" parent="player mlin/neck" unique_id=1729191639 instance=ExtResource("5_pbiqq")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, -11.351927, 0)
 
-[node name="Icosphere" parent="player mlin/neck/lav_glava" index="0" unique_id=2131626172]
+[node name="Icosphere" parent="player mlin/neck/lav_glava" index="0" unique_id=1078447194]
 cast_shadow = 3
 
 [node name="Control" type="Control" parent="player mlin" unique_id=758825908]
@@ -319,6 +319,7 @@ anchor_bottom = 1.0
 offset_top = -65.0
 offset_right = 196.0
 grow_vertical = 0
+theme_override_constants/outline_size = 8
 theme_override_font_sizes/font_size = 32
 text = "wheat"
 vertical_alignment = 1
@@ -328,6 +329,7 @@ layout_mode = 0
 offset_top = 512.0
 offset_right = 180.0
 offset_bottom = 580.0
+theme_override_constants/outline_size = 8
 theme_override_font_sizes/font_size = 32
 text = "Brašno"
 vertical_alignment = 1
@@ -346,6 +348,7 @@ offset_right = 102.0
 offset_bottom = -68.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_constants/outline_size = 7
 text = "press e to interact"
 horizontal_alignment = 1
 vertical_alignment = 1

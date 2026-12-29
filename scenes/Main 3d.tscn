@@ -6,7 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://dtqcij6t6avlo" path="res://3d models/lav/lav_tijelo/lav_tijelo (2).glb" id="2_5wbvw"]
 [ext_resource type="Texture2D" uid="uid://dl7g5s0bnypnq" path="res://images/sky.png" id="2_tyqmy"]
 [ext_resource type="PackedScene" uid="uid://bmcqbxpu5serl" path="res://3d models/lav/lav_glava/lav_glava.glb" id="4_5wbvw"]
-[ext_resource type="Script" uid="uid://dh4n5o5g2y47t" path="res://scripts/musket.gd" id="7_81vyt"]
+[ext_resource type="Script" uid="uid://bcyvoxeooorx6" path="res://scripts/musket.gd" id="7_81vyt"]
 [ext_resource type="PackedScene" uid="uid://dw6ud2vdmohtd" path="res://3d models/musket/musket.glb" id="7_tyqmy"]
 [ext_resource type="Script" uid="uid://bm4v4ejnvd3ey" path="res://scripts/control1.gd" id="8_ov2vb"]
 [ext_resource type="PackedScene" uid="uid://cox747i2wg2ry" path="res://scenes/mlin_izvanka.tscn" id="10_tyqmy"]
@@ -81,7 +81,7 @@ hit_from_inside = true
 [node name="lav_glava" parent="player/neck" unique_id=1729191639 instance=ExtResource("4_5wbvw")]
 transform = Transform3D(-4.371139e-09, 0, 0.1, 0, 0.1, 0, -0.1, 0, -4.371139e-09, 0, -1.1528343, 0)
 
-[node name="Icosphere" parent="player/neck/lav_glava" index="0" unique_id=2131626172]
+[node name="Icosphere" parent="player/neck/lav_glava" index="0" unique_id=1078447194]
 cast_shadow = 3
 
 [node name="CanvasLayer" type="CanvasLayer" parent="player" unique_id=161459391]
@@ -98,6 +98,7 @@ offset_right = 102.0
 offset_bottom = -68.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_constants/outline_size = 5
 text = "press e to interact"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -130,6 +131,9 @@ anchor_bottom = 1.0
 offset_top = -98.0
 offset_right = 296.0
 grow_vertical = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 8
 theme_override_font_sizes/font_size = 32
 text = "Wheat"
 vertical_alignment = 1
@@ -145,6 +149,7 @@ offset_left = -302.0
 offset_top = -95.0
 grow_horizontal = 0
 grow_vertical = 0
+theme_override_constants/outline_size = 8
 theme_override_font_sizes/font_size = 32
 text = "Bounce Gun"
 horizontal_alignment = 2
@@ -159,6 +164,7 @@ offset_left = -133.0
 offset_right = 133.0
 offset_bottom = 87.0
 grow_horizontal = 2
+theme_override_constants/outline_size = 8
 theme_override_font_sizes/font_size = 32
 text = "timer"
 horizontal_alignment = 1
