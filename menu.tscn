@@ -49,6 +49,7 @@ grow_vertical = 2
 script = ExtResource("1_lti8b")
 
 [node name="Button" type="Button" parent="." unique_id=1403968989]
+top_level = true
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -68,4 +69,15 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_ouk20")
 theme_override_styles/hover = SubResource("StyleBoxFlat_mae5d")
 text = "Main menu"
 
+[node name="Button2" type="Button" parent="." unique_id=1342600080]
+process_priority = 5
+visibility_layer = 0
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
