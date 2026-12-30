@@ -11,8 +11,11 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	pass
 
+	
 
 
+func _on_button_2_pressed() -> void:
+	queue_free()
 
 
 func _on_button_pressed() -> void:
@@ -20,5 +23,5 @@ func _on_button_pressed() -> void:
 	hide()
 
 
-func _on_button_2_pressed() -> void:
-	queue_free()
+func _on_button_3_pressed() -> void:
+	get_tree().quit()
