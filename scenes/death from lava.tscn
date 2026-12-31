@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cppvaeo5e2fji"]
 
 [ext_resource type="Texture2D" uid="uid://dn6gajsb2qf0p" path="res://images/istockphoto-1012404208-612x612.jpg" id="1_6j7s7"]
-[ext_resource type="Script" uid="uid://dyiqcuv3vbh8t" path="res://scripts/death_from_lava.gd" id="1_lyfh3"]
+[ext_resource type="Script" uid="uid://dyiqcuv3vbh8t" path="res://scripts/scene_swapping/button_swapping/death_lava_to_mill.gd" id="1_lyfh3"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_j1gch"]
 texture = ExtResource("1_6j7s7")

@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bab2qbp2wwhos"
-path.s3tc="res://.godot/imported/teren_trava.png-96679e5e06a627a31bb8ee339649ba0d.s3tc.ctex"
+uid="uid://oioqnir8x38u"
+path.s3tc="res://.godot/imported/teren_krošnja.png-6d9a64368aa89fcf1588a81bc09608c7.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "e5990dbf4e8d6f12fefa3f3073cb622f"
+"md5": "602da4fcf3acbc37acba7b85bced198a"
 }
 
 [deps]
 
-source_file="res://3d models/teren_old/teren_trava.png"
-dest_files=["res://.godot/imported/teren_trava.png-96679e5e06a627a31bb8ee339649ba0d.s3tc.ctex"]
+source_file="res://3d models/teren/teren_krošnja.png"
+dest_files=["res://.godot/imported/teren_krošnja.png-6d9a64368aa89fcf1588a81bc09608c7.s3tc.ctex"]
 
 [params]
 

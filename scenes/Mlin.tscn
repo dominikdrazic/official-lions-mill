@@ -1,18 +1,18 @@
 [gd_scene format=3 uid="uid://cf8o3fke4y8d8"]
 
 [ext_resource type="PackedScene" uid="uid://efww511t86wb" path="res://3d models/mlin_iznutra/mlin.glb" id="1_dq6xe"]
-[ext_resource type="Script" uid="uid://d2j2c3rkk8s6v" path="res://scripts/player_mlin.gd" id="2_87fun"]
+[ext_resource type="Script" uid="uid://d2j2c3rkk8s6v" path="res://scripts/physics/player/player_inside.gd" id="2_87fun"]
 [ext_resource type="PackedScene" uid="uid://dtqcij6t6avlo" path="res://3d models/lav/lav_tijelo/lav_tijelo (2).glb" id="4_njst4"]
 [ext_resource type="PackedScene" uid="uid://bmcqbxpu5serl" path="res://3d models/lav/lav_glava/lav_glava.glb" id="5_pbiqq"]
-[ext_resource type="Script" uid="uid://birsccdnts8by" path="res://scripts/control.gd" id="6_b08vs"]
+[ext_resource type="Script" uid="uid://birsccdnts8by" path="res://scripts/GUI/GUI_inside.gd" id="6_b08vs"]
 [ext_resource type="Texture2D" uid="uid://crlcxcn223iyy" path="res://images/3706814-200.png" id="7_266fv"]
-[ext_resource type="Script" uid="uid://e3iuedt5f7kh" path="res://scripts/static_body/static_body_3d1.gd" id="8_yic7c"]
-[ext_resource type="Script" uid="uid://dt8t78xk68qbc" path="res://scenes/interact_izlaz_vrata.gd" id="9_dq6xe"]
-[ext_resource type="Script" uid="uid://d2t38gq6bnxt5" path="res://scripts/static_body/static_body_3d_3.gd" id="9_smf0e"]
+[ext_resource type="Script" uid="uid://e3iuedt5f7kh" path="res://scripts/interactions/interact_1.gd" id="8_yic7c"]
+[ext_resource type="Script" uid="uid://dt8t78xk68qbc" path="res://scripts/interactions/interact_8.gd" id="9_dq6xe"]
+[ext_resource type="Script" uid="uid://d2t38gq6bnxt5" path="res://scripts/interactions/interact_2.gd" id="9_smf0e"]
 [ext_resource type="PackedScene" uid="uid://cajow5e87o5x0" path="res://3d models/mlinica/mlinica.glb" id="11_pbiqq"]
-[ext_resource type="Script" uid="uid://b43kl0j3imuh6" path="res://scripts/mlinica.gd" id="12_b08vs"]
-[ext_resource type="Script" uid="uid://bn6g0y7s20a3s" path="res://scripts/static_body/static_body_3d_5.gd" id="13_266fv"]
-[ext_resource type="Script" uid="uid://e2q55rfq2rya" path="res://scripts/static_body/static_body_3d_6.gd" id="14_unfpe"]
+[ext_resource type="Script" uid="uid://b43kl0j3imuh6" path="res://scripts/game objects/mlinica.gd" id="12_b08vs"]
+[ext_resource type="Script" uid="uid://bn6g0y7s20a3s" path="res://scripts/interactions/interact_3.gd" id="13_266fv"]
+[ext_resource type="Script" uid="uid://e2q55rfq2rya" path="res://scripts/interactions/interact_7.gd" id="14_unfpe"]
 [ext_resource type="AudioStream" uid="uid://btqpkt4k41aaa" path="res://music/theme_inside.wav" id="15_q3u1g"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_87fun"]
@@ -161,16 +161,16 @@ shadow_blur = 0.0
 [node name="mlin" parent="." unique_id=581571603 instance=ExtResource("1_dq6xe")]
 transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 0, 0.491, 0)
 
-[node name="svića" parent="mlin" index="2" unique_id=1834949800]
+[node name="svića" parent="mlin" index="2" unique_id=1645339225]
 cast_shadow = 0
 
-[node name="svića_001" parent="mlin" index="3" unique_id=1410470601]
+[node name="svića_001" parent="mlin" index="3" unique_id=861421286]
 cast_shadow = 0
 
-[node name="svića_002" parent="mlin" index="4" unique_id=2000640875]
+[node name="svića_002" parent="mlin" index="4" unique_id=265504199]
 cast_shadow = 0
 
-[node name="svića_003" parent="mlin" index="5" unique_id=1762149023]
+[node name="svića_003" parent="mlin" index="5" unique_id=990673949]
 cast_shadow = 0
 
 [node name="StaticBody3D4" type="StaticBody3D" parent="mlin" unique_id=2055861582]
@@ -284,7 +284,7 @@ hit_from_inside = true
 [node name="lav_glava" parent="player mlin/neck" unique_id=1729191639 instance=ExtResource("5_pbiqq")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, -11.351927, 0)
 
-[node name="Icosphere" parent="player mlin/neck/lav_glava" index="0" unique_id=1078447194]
+[node name="Icosphere" parent="player mlin/neck/lav_glava" index="0" unique_id=2131626172]
 cast_shadow = 3
 
 [node name="Control" type="Control" parent="player mlin" unique_id=758825908]

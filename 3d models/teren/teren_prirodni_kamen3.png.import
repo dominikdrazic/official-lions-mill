@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://degtcfnt4pqmr"
-path.s3tc="res://.godot/imported/teren2_volcano.png-e2708b90ff2628b8ca222069c54b3b0a.s3tc.ctex"
+uid="uid://c6w28yv0u103c"
+path.s3tc="res://.godot/imported/teren_prirodni_kamen3.png-02cb5177ae06eee91e56674e30d18e0d.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "5cd23a5862fea9d168254e105035de45"
+"md5": "d45c77563133990318b97a322e413954"
 }
 
 [deps]
 
-source_file="res://3d models/teren/teren2_volcano.png"
-dest_files=["res://.godot/imported/teren2_volcano.png-e2708b90ff2628b8ca222069c54b3b0a.s3tc.ctex"]
+source_file="res://3d models/teren/teren_prirodni_kamen3.png"
+dest_files=["res://.godot/imported/teren_prirodni_kamen3.png-02cb5177ae06eee91e56674e30d18e0d.s3tc.ctex"]
 
 [params]
 

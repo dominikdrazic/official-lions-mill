@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bda5dnyb1ewdq"]
 
-[ext_resource type="Script" uid="uid://cwj6lggp32bye" path="res://scripts/story.gd" id="1_27gb3"]
+[ext_resource type="Script" uid="uid://cwj6lggp32bye" path="res://scripts/scene_swapping/auto_swapping/story.gd" id="1_27gb3"]
 [ext_resource type="VideoStream" uid="uid://bgf71k7pwjsx" path="res://Lore.ogv" id="2_bwkhw"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_27gb3"]

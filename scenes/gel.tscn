@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://da2nqtunjfpns"]
 
-[ext_resource type="Script" uid="uid://b1t7xk6d42th4" path="res://scripts/gel.gd" id="1_q8tcr"]
+[ext_resource type="Script" uid="uid://b1t7xk6d42th4" path="res://scripts/physics/gel/gel.gd" id="1_q8tcr"]
 
 [sub_resource type="SphereMesh" id="SphereMesh_5wbvw"]
 

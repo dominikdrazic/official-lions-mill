@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c6ewg4tqh1du"
-path.s3tc="res://.godot/imported/teren2_lava_texture.png-611389336d2e8bde49b35a714e11e6b4.s3tc.ctex"
+uid="uid://wsrfqaf2oryh"
+path.s3tc="res://.godot/imported/teren_prirodni_kamen2.png-fb012708c0109cd753ff88e5606781a5.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "a4f62485d8e439b6453477bab0219101"
+"md5": "cdca805a5781185f04158091258ad23c"
 }
 
 [deps]
 
-source_file="res://3d models/teren/teren2_lava_texture.png"
-dest_files=["res://.godot/imported/teren2_lava_texture.png-611389336d2e8bde49b35a714e11e6b4.s3tc.ctex"]
+source_file="res://3d models/teren/teren_prirodni_kamen2.png"
+dest_files=["res://.godot/imported/teren_prirodni_kamen2.png-fb012708c0109cd753ff88e5606781a5.s3tc.ctex"]
 
 [params]
 

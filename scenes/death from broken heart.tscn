@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://s65dw5vop1bn"]
 
-[ext_resource type="Script" uid="uid://d0btv8aqum443" path="res://scripts/death_from_broken_heart.gd" id="1_fm6sw"]
+[ext_resource type="Script" uid="uid://d0btv8aqum443" path="res://scripts/scene_swapping/button_swapping/death_time_to_mill.gd" id="1_fm6sw"]
 [ext_resource type="Texture2D" uid="uid://dqi40w1ik06au" path="res://images/images.jpg" id="2_ho200"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_j1gch"]

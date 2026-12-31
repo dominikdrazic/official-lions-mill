@@ -59,7 +59,7 @@ var crouch_depth = 0
 
 const MOUSE_SENS: float = 0.005
 
-var menu = preload("res://menu.tscn")
+var menu = preload("res://scenes/menu_pop_up.tscn")
 
 func _ready():
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED

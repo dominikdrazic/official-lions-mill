@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://c5pn0bkehnxym"
-path="res://.godot/imported/teren2.glb-5f31d76f4ebc8f5b82529964e465617a.scn"
+uid="uid://dcglw0e7aqbv7"
+path="res://.godot/imported/teren.glb-3caca4bd28d078fa331dae22b862d206.scn"
 
 [deps]
 
-source_file="res://3d models/teren/teren2.glb"
-dest_files=["res://.godot/imported/teren2.glb-5f31d76f4ebc8f5b82529964e465617a.scn"]
+source_file="res://3d models/teren/teren.glb"
+dest_files=["res://.godot/imported/teren.glb-3caca4bd28d078fa331dae22b862d206.scn"]
 
 [params]
 

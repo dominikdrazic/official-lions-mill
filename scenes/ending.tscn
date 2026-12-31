@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://buchchf44ijvl"]
 
-[ext_resource type="Script" uid="uid://bm8vnk4jcwqry" path="res://scripts/ending.gd" id="1_fsb5k"]
+[ext_resource type="Script" uid="uid://bm8vnk4jcwqry" path="res://scripts/scene_swapping/auto_swapping/ending.gd" id="1_fsb5k"]
 [ext_resource type="Texture2D" uid="uid://c7p8fjxqf8tlt" path="res://images/ending_bckg.png" id="2_dmh3q"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bipbk"]

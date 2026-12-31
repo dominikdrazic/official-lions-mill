@@ -54,7 +54,7 @@ var start_rotation_4 = 3.14/2+0.1
 
 var crouch_depth = 0
 
-var menu = preload("res://menu.tscn")
+var menu = preload("res://scenes/menu_pop_up.tscn")
 
 
 const MOUSE_SENS: float = 0.005

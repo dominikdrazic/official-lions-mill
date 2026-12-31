@@ -1,19 +1,19 @@
 [gd_scene format=3 uid="uid://be3j6sqnex52q"]
 
-[ext_resource type="Script" uid="uid://bdckosfonyidl" path="res://scenes/main_3d.gd" id="1_iupmp"]
-[ext_resource type="Script" uid="uid://c06rq55jq147g" path="res://scripts/character_body_3d.gd" id="1_kqks0"]
+[ext_resource type="Script" uid="uid://bdckosfonyidl" path="res://scripts/game objects/main_3d.gd" id="1_iupmp"]
+[ext_resource type="Script" uid="uid://c06rq55jq147g" path="res://scripts/physics/player/player_outside.gd" id="1_kqks0"]
 [ext_resource type="Texture2D" uid="uid://crlcxcn223iyy" path="res://images/3706814-200.png" id="2_0akgw"]
 [ext_resource type="PackedScene" uid="uid://dtqcij6t6avlo" path="res://3d models/lav/lav_tijelo/lav_tijelo (2).glb" id="2_5wbvw"]
 [ext_resource type="Texture2D" uid="uid://dl7g5s0bnypnq" path="res://images/sky.png" id="2_tyqmy"]
 [ext_resource type="PackedScene" uid="uid://bmcqbxpu5serl" path="res://3d models/lav/lav_glava/lav_glava.glb" id="4_5wbvw"]
-[ext_resource type="Script" uid="uid://bcyvoxeooorx6" path="res://scripts/musket.gd" id="7_81vyt"]
+[ext_resource type="Script" uid="uid://dh4n5o5g2y47t" path="res://scripts/game objects/musket.gd" id="7_81vyt"]
 [ext_resource type="PackedScene" uid="uid://dw6ud2vdmohtd" path="res://3d models/musket/musket.glb" id="7_tyqmy"]
-[ext_resource type="Script" uid="uid://bm4v4ejnvd3ey" path="res://scripts/control1.gd" id="8_ov2vb"]
+[ext_resource type="Script" uid="uid://bm4v4ejnvd3ey" path="res://scripts/GUI/GUI_outside.gd" id="8_ov2vb"]
 [ext_resource type="PackedScene" uid="uid://cox747i2wg2ry" path="res://scenes/mlin_izvanka.tscn" id="10_tyqmy"]
-[ext_resource type="PackedScene" uid="uid://bx86famuhh8kn" path="res://scenes/teren.tscn" id="10_w82te"]
-[ext_resource type="Script" uid="uid://dsccydns6hsvd" path="res://scripts/teren.gd" id="11_sdmtn"]
-[ext_resource type="Script" uid="uid://cyvncx4kxvpqh" path="res://scenes/mill_eneterence_vrata.gd" id="13_sdmtn"]
-[ext_resource type="Script" uid="uid://cfehuiybad7vx" path="res://scripts/static_body/static_body_3d_2.gd" id="14_bipbk"]
+[ext_resource type="PackedScene" uid="uid://c3ylm4vukq7gu" path="res://scenes/teren.tscn" id="11_81vyt"]
+[ext_resource type="Script" uid="uid://bk3f03v1w65oh" path="res://scripts/game objects/teren.gd" id="12_iupmp"]
+[ext_resource type="Script" uid="uid://cyvncx4kxvpqh" path="res://scripts/interactions/interact_9.gd" id="13_sdmtn"]
+[ext_resource type="Script" uid="uid://cfehuiybad7vx" path="res://scripts/interactions/interact_4.gd" id="14_bipbk"]
 [ext_resource type="AudioStream" uid="uid://lyn2ffin2850" path="res://music/theme_outside.wav" id="16_438sc"]
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_aiyxu"]
@@ -51,7 +51,10 @@ environment = SubResource("Environment_g2wno")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1208657185]
 transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 7.3217278, 0)
+light_color = Color(0.7464704, 0.6267802, 0.55873334, 1)
 shadow_enabled = true
+shadow_opacity = 0.75
+directional_shadow_max_distance = 465.7
 
 [node name="player" type="CharacterBody3D" parent="." unique_id=553121735 groups=["player"]]
 unique_name_in_owner = true
@@ -81,7 +84,7 @@ hit_from_inside = true
 [node name="lav_glava" parent="player/neck" unique_id=1729191639 instance=ExtResource("4_5wbvw")]
 transform = Transform3D(-4.371139e-09, 0, 0.1, 0, 0.1, 0, -0.1, 0, -4.371139e-09, 0, -1.1528343, 0)
 
-[node name="Icosphere" parent="player/neck/lav_glava" index="0" unique_id=1078447194]
+[node name="Icosphere" parent="player/neck/lav_glava" index="0" unique_id=2131626172]
 cast_shadow = 3
 
 [node name="CanvasLayer" type="CanvasLayer" parent="player" unique_id=161459391]
@@ -191,9 +194,84 @@ theme_override_styles/panel = SubResource("StyleBoxTexture_d8rko")
 collision_layer = 3
 collision_mask = 3
 
-[node name="teren" parent="." unique_id=376178614 instance=ExtResource("10_w82te")]
+[node name="teren" parent="." unique_id=153943908 instance=ExtResource("11_81vyt")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.08, -3.41, -0.642)
-script = ExtResource("11_sdmtn")
+script = ExtResource("12_iupmp")
+
+[node name="Cube" parent="teren" index="26" unique_id=1240689354]
+cast_shadow = 0
+
+[node name="Cube_001" parent="teren" index="27" unique_id=1166122317]
+cast_shadow = 0
+
+[node name="Cube_002" parent="teren" index="28" unique_id=1526458881]
+cast_shadow = 0
+
+[node name="Cube_003" parent="teren" index="29" unique_id=1958932447]
+cast_shadow = 0
+
+[node name="Cube_004" parent="teren" index="30" unique_id=1991169802]
+cast_shadow = 0
+
+[node name="Cube_005" parent="teren" index="31" unique_id=1307458055]
+cast_shadow = 0
+
+[node name="Cube_006" parent="teren" index="32" unique_id=1740133661]
+cast_shadow = 0
+
+[node name="Cube_007" parent="teren" index="33" unique_id=613119438]
+cast_shadow = 0
+
+[node name="Cube_008" parent="teren" index="34" unique_id=1927814289]
+cast_shadow = 0
+
+[node name="Cube_009" parent="teren" index="35" unique_id=1472114056]
+cast_shadow = 0
+
+[node name="Cube_010" parent="teren" index="36" unique_id=1839470601]
+cast_shadow = 0
+
+[node name="Cube_011" parent="teren" index="37" unique_id=1733235799]
+cast_shadow = 0
+
+[node name="Cube_012" parent="teren" index="38" unique_id=1748111159]
+cast_shadow = 0
+
+[node name="Cube_013" parent="teren" index="39" unique_id=968446007]
+cast_shadow = 0
+
+[node name="Cube_014" parent="teren" index="40" unique_id=415420650]
+cast_shadow = 0
+
+[node name="Cube_015" parent="teren" index="41" unique_id=64845060]
+cast_shadow = 0
+
+[node name="Cube_016" parent="teren" index="42" unique_id=1280745969]
+cast_shadow = 0
+
+[node name="Cube_017" parent="teren" index="43" unique_id=13312221]
+cast_shadow = 0
+
+[node name="Cube_018" parent="teren" index="44" unique_id=1949934640]
+cast_shadow = 0
+
+[node name="Cube_019" parent="teren" index="45" unique_id=1712903379]
+cast_shadow = 0
+
+[node name="Cube_020" parent="teren" index="46" unique_id=1006452160]
+cast_shadow = 0
+
+[node name="Cube_021" parent="teren" index="47" unique_id=718800417]
+cast_shadow = 0
+
+[node name="Cube_022" parent="teren" index="48" unique_id=866992310]
+cast_shadow = 0
+
+[node name="Cube_023" parent="teren" index="49" unique_id=1264115613]
+cast_shadow = 0
+
+[node name="Cube_024" parent="teren" index="50" unique_id=1237770029]
+cast_shadow = 0
 
 [node name="mill_eneterence_krov" type="StaticBody3D" parent="." unique_id=1230791833]
 collision_layer = 4

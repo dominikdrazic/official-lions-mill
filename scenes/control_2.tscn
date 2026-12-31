@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cyh6vufg1k6lj"]
 
-[ext_resource type="Texture2D" uid="uid://q5d1ey16l6vg" path="res://music/gear-wheel-icon-metal-gear-free-png.webp" id="1_4yna2"]
+[ext_resource type="Texture2D" uid="uid://q5d1ey16l6vg" path="res://gear-wheel-icon-metal-gear-free-png.webp" id="1_4yna2"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_j1gch"]
 texture = ExtResource("1_4yna2")

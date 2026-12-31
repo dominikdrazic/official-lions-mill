@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b74wv44wnmgob"
-path.s3tc="res://.godot/imported/teren_lava_texture.png-08664f33a4062b22e9bea5f8a2b4b78a.s3tc.ctex"
+uid="uid://qpegsxlx2rjf"
+path.s3tc="res://.godot/imported/teren_trava.png-b180823f923526c17a65efd56d663863.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "a4f62485d8e439b6453477bab0219101"
+"md5": "9262246a448dae403c7403861e8b94aa"
 }
 
 [deps]
 
-source_file="res://3d models/teren_old/teren_lava_texture.png"
-dest_files=["res://.godot/imported/teren_lava_texture.png-08664f33a4062b22e9bea5f8a2b4b78a.s3tc.ctex"]
+source_file="res://3d models/teren/teren_trava.png"
+dest_files=["res://.godot/imported/teren_trava.png-b180823f923526c17a65efd56d663863.s3tc.ctex"]
 
 [params]
 

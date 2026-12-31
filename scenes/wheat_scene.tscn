@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://d3jcha1jhg7c2"]
 
-[ext_resource type="Script" uid="uid://bvrb7x2a32dee" path="res://scripts/static_body/static_body_3d.gd" id="1_r33bm"]
+[ext_resource type="Script" uid="uid://bvrb7x2a32dee" path="res://scripts/interactions/interact_wheat.gd" id="1_r33bm"]
 [ext_resource type="PackedScene" uid="uid://16r6gp6uu3gg" path="res://3d models/wheat/wheat.glb" id="2_5ppqp"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_wruv7"]

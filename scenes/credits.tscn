@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://db3r6gwus28u2"]
 
-[ext_resource type="Script" uid="uid://cx74kg05a47lv" path="res://scripts/credits.gd" id="1_nm7lk"]
+[ext_resource type="Script" uid="uid://cx74kg05a47lv" path="res://scripts/scene_swapping/button_swapping/credits_to_main_menu.gd" id="1_nm7lk"]
 [ext_resource type="Texture2D" uid="uid://fxshfiytmddu" path="res://images/531e5d411243c6505aae.jpeg" id="2_c1t8d"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_j1gch"]

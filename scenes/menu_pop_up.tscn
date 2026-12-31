@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://5gmklybafgjj"]
 
-[ext_resource type="Script" uid="uid://bfa8okvugbqxe" path="res://menu.gd" id="1_lti8b"]
+[ext_resource type="Script" uid="uid://bfa8okvugbqxe" path="res://scripts/scene_swapping/button_swapping/return_to_main_menu.gd" id="1_n637y"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lti8b"]
 bg_color = Color(0.93365467, 0.20783105, 0.18909079, 1)
@@ -46,7 +46,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_lti8b")
+script = ExtResource("1_n637y")
 
 [node name="Button" type="Button" parent="." unique_id=1126311187]
 process_priority = 100
@@ -69,6 +69,7 @@ theme_override_font_sizes/font_size = 32
 theme_override_styles/normal = SubResource("StyleBoxFlat_lti8b")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_ouk20")
 theme_override_styles/hover = SubResource("StyleBoxFlat_mae5d")
+button_mask = 7
 text = "Main menu"
 
 [node name="Button2" type="Button" parent="." unique_id=936430437]
@@ -82,6 +83,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+button_mask = 7
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
